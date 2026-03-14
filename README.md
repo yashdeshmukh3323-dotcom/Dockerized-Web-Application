@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dockerized Web Application
 
 Containerized a web application using Docker to ensure consistent development and deployment environments. Created Dockerfiles and built container images to run the application efficiently. This project demonstrates the use of containerization for application portability and scalability.
@@ -24,3 +25,6 @@ To run locally without Docker:
 ## Stopping the Application
 
 Run `docker-compose down` to stop and remove the containers.
+=======
+# Dockerized-Web-Application
+>>>>>>> 8c1f8053a17e92325dc442fc124409182ccefc86
